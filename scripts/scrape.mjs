@@ -37,6 +37,8 @@ for (const [group, cats] of Object.entries(GROUPS)) {
     spots: li.innerText.match(/(\d+)\s+place/)?.[1] ?? null,
     img: li.querySelector("img")?.getAttribute("src") || "",
   })));
+  console.log(group, 'lignes:', rows.length, 'boutons:', await page.locator('button.btn').count(), 'h3:', await page.locator('h3').count(), 'plus:', await page.getByRole('button',{name:/plus d.horaires/i}).count());
+  console.log((await page.locator('body').innerText()).slice(0,600).replace(/\n+/g,' | '));
   for (const r of rows) {
     const d = r.label.match(/(\d{1,2}) (\p{L}+) (\d{4})$/u);
     if (!d || !MOIS[d[2]]) continue;
