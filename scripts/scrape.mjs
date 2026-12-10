@@ -18,27 +18,37 @@ const seen = new Map();
 for (const [group, cats] of Object.entries(GROUPS)) {
   const page = await ctx.newPage();
   await page.goto(BASE + "?" + cats.map(c => "categories[]=" + encodeURIComponent(c)).join("&"), { waitUntil: "networkidle" });
-  for (const re of [/horaires pr.c.dents/i, /plus d.horaires/i]) {
-    let idle = 0, last = -1;
-    for (let i = 0; i < 120 && idle < 4; i++) {
-      const n = await page.locator("button.btn").count();
-      idle = n === last ? idle + 1 : 0;
-      last = n;
-      const btn = page.getByRole("button", { name: re }).first();
-      if ((await btn.isVisible().catch(() => false)) && (await btn.isEnabled().catch(() => false))) {
-        await btn.click({ timeout: 5000 }).catch(() => {});
-      }
-      await page.waitForTimeout(1500);
-    }
+  const rows = [];
+  const grab = async () => {
+    const got = await page.$$eval("li:has(button.btn)", lis => lis.map(li => ({
+      label: li.querySelector("button.btn")?.getAttribute("aria-label") || "",
+      time: li.querySelector("h3")?.textContent.trim() || "",
+      name: li.querySelector("h4")?.textContent.trim() || "",
+      meta: li.querySelector("h4 + p")?.textContent.replace(/\u00a0/g, " ").trim() || "",
+      spots: li.innerText.match(/(\d+)\s+place/)?.[1] ?? null,
+      img: li.querySelector("img")?.getAttribute("src") || "",
+    })));
+    let fresh = 0;
+    for (const r of got) { const k = r.label + r.time; if (!rows.some(x => x.label + x.time === k)) { rows.push(r); fresh++; } }
+    return fresh;
+  };
+  // La liste est une fenêtre : on remonte au début, puis on avance en relevant chaque étape.
+  for (let i = 0; i < 60; i++) {
+    const prev = page.getByRole("button", { name: /horaires pr.c.dents/i }).first();
+    if (!(await prev.isVisible().catch(() => false)) || !(await prev.isEnabled().catch(() => false))) break;
+    await prev.click({ timeout: 5000 }).catch(() => {});
+    await page.waitForTimeout(1200);
   }
-  const rows = await page.$$eval("li:has(button.btn)", lis => lis.map(li => ({
-    label: li.querySelector("button.btn")?.getAttribute("aria-label") || "",
-    time: li.querySelector("h3")?.textContent.trim() || "",
-    name: li.querySelector("h4")?.textContent.trim() || "",
-    meta: li.querySelector("h4 + p")?.textContent.replace(/ /g, " ").trim() || "",
-    spots: li.innerText.match(/(\d+)\s+place/)?.[1] ?? null,
-    img: li.querySelector("img")?.getAttribute("src") || "",
-  })));
+  await grab();
+  let idle = 0;
+  for (let i = 0; i < 120 && idle < 3; i++) {
+    const more = page.getByRole("button", { name: /plus d.horaires/i }).first();
+    if ((await more.isVisible().catch(() => false)) && (await more.isEnabled().catch(() => false))) {
+      await more.click({ timeout: 5000 }).catch(() => {});
+    }
+    await page.waitForTimeout(1500);
+    idle = (await grab()) === 0 ? idle + 1 : 0;
+  }
   console.log(group, 'lignes:', rows.length);
   for (const r of rows) {
     const d = r.label.match(/(\d{1,2}) (\p{L}+) (\d{4})$/u);
