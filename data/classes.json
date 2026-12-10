@@ -1,1 +1,161 @@
-{"updated":null,"classes":[]}
+{
+ "updated": "2026-12-10T10:50:07.405Z",
+ "classes": [
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "name": "Bougie pâtisserie en famille (duo parent-enfant)",
+   "duration": "2 heures",
+   "price": 50,
+   "spots": 4,
+   "typeId": "99634268",
+   "groups": [
+    "famille"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=99634268"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:00",
+   "name": "Goûter + bougies gourmandes",
+   "duration": "2 heures",
+   "price": 60,
+   "spots": 7,
+   "typeId": "100509205",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509205"
+  },
+  {
+   "date": "2027-01-23",
+   "time": "14:00",
+   "name": "Bougie pâtisserie en famille (duo parent-enfant)",
+   "duration": "2 heures",
+   "price": 50,
+   "spots": 4,
+   "typeId": "99634268",
+   "groups": [
+    "famille"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=99634268"
+  },
+  {
+   "date": "2027-02-13",
+   "time": "10:00",
+   "name": "Bougie pâtisserie en famille (duo parent-enfant)",
+   "duration": "2 heures",
+   "price": 50,
+   "spots": 4,
+   "typeId": "99634268",
+   "groups": [
+    "famille"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=99634268"
+  },
+  {
+   "date": "2027-02-17",
+   "time": "14:30",
+   "name": "Ma première broderie en famille (duo parent-enfant, dès 6 ans)",
+   "duration": "1 heure 30 minutes",
+   "price": 40,
+   "spots": 6,
+   "typeId": "91029942",
+   "groups": [
+    "famille"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=91029942"
+  },
+  {
+   "date": "2027-02-18",
+   "time": "18:30",
+   "name": "Atelier broderie sur bob ou casquette",
+   "duration": "2 heures 30 minutes",
+   "price": 50,
+   "spots": 2,
+   "typeId": "96852670",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=96852670"
+  },
+  {
+   "date": "2027-02-18",
+   "time": "18:30",
+   "name": "Broderie point de croix + kit Cotton Clara au choix",
+   "duration": "2 heures",
+   "price": 45,
+   "spots": 6,
+   "typeId": "99637257",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=99637257"
+  },
+  {
+   "date": "2027-02-18",
+   "time": "18:30",
+   "name": "Atelier broderie sur t-shirt",
+   "duration": "2 heures 30 minutes",
+   "price": 60,
+   "spots": 20,
+   "typeId": "84120233",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120233"
+  },
+  {
+   "date": "2027-02-18",
+   "time": "18:30",
+   "name": "Atelier broderie : ramenez vos vêtements",
+   "duration": "2 heures 30 minutes",
+   "price": 40,
+   "spots": 20,
+   "typeId": "85037269",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=85037269"
+  },
+  {
+   "date": "2027-02-25",
+   "time": "18:30",
+   "name": "Atelier broderie perlée",
+   "duration": "2 heures 30 minutes",
+   "price": 40,
+   "spots": 20,
+   "typeId": "84120357",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120357"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "10:00",
+   "name": "Tisse ton luminaire",
+   "duration": "2 heures 30 minutes",
+   "price": 50,
+   "spots": 3,
+   "typeId": "89327899",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=89327899"
+  },
+  {
+   "date": "2027-02-27",
+   "time": "14:30",
+   "name": "Atelier attrape-soleil / sun-catcher",
+   "duration": "1 heure 30 minutes",
+   "price": 35,
+   "spots": 8,
+   "typeId": "96817135",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=96817135"
+  }
+ ]
+}
