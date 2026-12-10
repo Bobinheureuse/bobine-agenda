@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:21:51.546Z",
+ "updated": "2026-12-10T20:50:07.445Z",
  "classes": [
   {
    "date": "2026-12-11",
@@ -208,6 +208,45 @@
     "noel"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100522093"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "13:00",
+   "name": "Flash broderie",
+   "duration": "1 heure",
+   "price": 20,
+   "spots": 10,
+   "typeId": null,
+   "groups": [
+    "noel"
+   ],
+   "url": "https://bobinelyon.as.me/schedule/1270a6ce/"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "14:30",
+   "name": "Flash tufting",
+   "duration": "1 heure",
+   "price": 40,
+   "spots": 4,
+   "typeId": null,
+   "groups": [
+    "noel"
+   ],
+   "url": "https://bobinelyon.as.me/schedule/1270a6ce/"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
+   "name": "Mini attrape-soleil",
+   "duration": "1 heure",
+   "price": 20,
+   "spots": 10,
+   "typeId": null,
+   "groups": [
+    "noel"
+   ],
+   "url": "https://bobinelyon.as.me/schedule/1270a6ce/"
   },
   {
    "date": "2026-12-21",
