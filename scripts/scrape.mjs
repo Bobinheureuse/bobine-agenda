@@ -18,12 +18,16 @@ const seen = new Map();
 for (const [group, cats] of Object.entries(GROUPS)) {
   const page = await ctx.newPage();
   await page.goto(BASE + "?" + cats.map(c => "categories[]=" + encodeURIComponent(c)).join("&"), { waitUntil: "networkidle" });
-  for (let i = 0; i < 60; i++) {
+  let idle = 0, last = -1;
+  for (let i = 0; i < 120 && idle < 4; i++) {
+    const n = await page.locator("button.btn").count();
+    idle = n === last ? idle + 1 : 0;
+    last = n;
     const more = page.getByRole("button", { name: /plus d.horaires/i }).first();
-    if (!(await more.isVisible().catch(() => false))) break;
-    if (!(await more.isEnabled().catch(() => false))) break;
-    await more.click({ timeout: 5000 }).catch(() => {});
-    await page.waitForTimeout(900);
+    if ((await more.isVisible().catch(() => false)) && (await more.isEnabled().catch(() => false))) {
+      await more.click({ timeout: 5000 }).catch(() => {});
+    }
+    await page.waitForTimeout(1500);
   }
   const rows = await page.$$eval("li:has(button.btn)", lis => lis.map(li => ({
     label: li.querySelector("button.btn")?.getAttribute("aria-label") || "",
