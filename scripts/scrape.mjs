@@ -21,7 +21,8 @@ for (const [group, cats] of Object.entries(GROUPS)) {
   for (let i = 0; i < 60; i++) {
     const more = page.getByRole("button", { name: /plus d.horaires/i }).first();
     if (!(await more.isVisible().catch(() => false))) break;
-    await more.click();
+    if (!(await more.isEnabled().catch(() => false))) break;
+    await more.click({ timeout: 5000 }).catch(() => {});
     await page.waitForTimeout(900);
   }
   const rows = await page.$$eval("li:has(button.btn)", lis => lis.map(li => ({
