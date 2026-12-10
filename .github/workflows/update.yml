@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: "*/30 * * * *"
   workflow_dispatch:
+  push:
+    paths: ["scripts/**", ".github/workflows/**"]
 permissions:
   contents: write
 jobs:
@@ -12,12 +14,11 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 20 }
-      - run: node scripts/fetch.mjs
-        env:
-          ACUITY_API_KEY: ${{ secrets.ACUITY_API_KEY }}
+      - run: npm install --no-audit --no-fund && npx playwright install --with-deps chromium
+      - run: node scripts/scrape.mjs
       - name: Publier si changement
         run: |
           git config user.name "agenda-bot"
           git config user.email "bonjour@bobinelyon.com"
           git add data/classes.json
-          git diff --cached --quiet -I'"updated"' || (git commit -m "Mise à jour de l'agenda" && git push)
+          if git diff --cached --quiet; then echo "rien de neuf"; else git commit -m "Mise à jour de l'agenda" && git pull --rebase -q && git push; fi
