@@ -18,16 +18,18 @@ const seen = new Map();
 for (const [group, cats] of Object.entries(GROUPS)) {
   const page = await ctx.newPage();
   await page.goto(BASE + "?" + cats.map(c => "categories[]=" + encodeURIComponent(c)).join("&"), { waitUntil: "networkidle" });
-  let idle = 0, last = -1;
-  for (let i = 0; i < 120 && idle < 4; i++) {
-    const n = await page.locator("button.btn").count();
-    idle = n === last ? idle + 1 : 0;
-    last = n;
-    const more = page.getByRole("button", { name: /plus d.horaires/i }).first();
-    if ((await more.isVisible().catch(() => false)) && (await more.isEnabled().catch(() => false))) {
-      await more.click({ timeout: 5000 }).catch(() => {});
+  for (const re of [/horaires pr.c.dents/i, /plus d.horaires/i]) {
+    let idle = 0, last = -1;
+    for (let i = 0; i < 120 && idle < 4; i++) {
+      const n = await page.locator("button.btn").count();
+      idle = n === last ? idle + 1 : 0;
+      last = n;
+      const btn = page.getByRole("button", { name: re }).first();
+      if ((await btn.isVisible().catch(() => false)) && (await btn.isEnabled().catch(() => false))) {
+        await btn.click({ timeout: 5000 }).catch(() => {});
+      }
+      await page.waitForTimeout(1500);
     }
-    await page.waitForTimeout(1500);
   }
   const rows = await page.$$eval("li:has(button.btn)", lis => lis.map(li => ({
     label: li.querySelector("button.btn")?.getAttribute("aria-label") || "",
@@ -37,8 +39,7 @@ for (const [group, cats] of Object.entries(GROUPS)) {
     spots: li.innerText.match(/(\d+)\s+place/)?.[1] ?? null,
     img: li.querySelector("img")?.getAttribute("src") || "",
   })));
-  console.log(group, 'lignes:', rows.length, 'boutons:', await page.locator('button.btn').count(), 'h3:', await page.locator('h3').count(), 'plus:', await page.getByRole('button',{name:/plus d.horaires/i}).count());
-  console.log((await page.locator('body').innerText()).slice(0,600).replace(/\n+/g,' | '));
+  console.log(group, 'lignes:', rows.length);
   for (const r of rows) {
     const d = r.label.match(/(\d{1,2}) (\p{L}+) (\d{4})$/u);
     if (!d || !MOIS[d[2]]) continue;
