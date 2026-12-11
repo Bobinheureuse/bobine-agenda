@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-11T05:10:12.071Z",
+ "updated": "2026-12-11T07:07:55.287Z",
  "classes": [
-  {
-   "date": "2026-12-11",
-   "time": "18:30",
-   "name": "Apéro déco de Noël en céramique",
-   "duration": "1 heure 30 minutes",
-   "price": 15,
-   "spots": 8,
-   "typeId": "100509384",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509384"
-  },
   {
    "date": "2026-12-12",
    "time": "14:00",
