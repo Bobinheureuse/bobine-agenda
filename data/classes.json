@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:03:37.225Z",
+ "updated": "2026-12-11T19:13:38.237Z",
  "classes": [
   {
    "date": "2026-12-12",
@@ -631,7 +631,7 @@
    "name": "Atelier bougie gourmande",
    "duration": "2 heures",
    "price": 50,
-   "spots": 3,
+   "spots": 0,
    "typeId": "86231248",
    "groups": [
     "adultes"
