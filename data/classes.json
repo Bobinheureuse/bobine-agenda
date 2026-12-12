@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-12T00:25:27.271Z",
+ "updated": "2026-12-12T02:12:32.524Z",
  "classes": [
-  {
-   "date": "2026-12-12",
-   "time": "14:00",
-   "name": "Peinture sur céramique - à partir de 35€",
-   "duration": "1 heure 30 minutes",
-   "price": 15,
-   "spots": 8,
-   "typeId": "96812470",
-   "groups": [
-    "adultes"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=96812470"
-  },
   {
    "date": "2026-12-12",
    "time": "16:30",
