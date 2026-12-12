@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-12T08:40:43.270Z",
+ "updated": "2026-12-12T10:11:11.187Z",
  "classes": [
-  {
-   "date": "2026-12-12",
-   "time": "16:30",
-   "name": "Peinture sur boule de Noël en verre",
-   "duration": "2 heures",
-   "price": 40,
-   "spots": 8,
-   "typeId": "100522088",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100522088"
-  },
   {
    "date": "2026-12-16",
    "time": "15:00",
