@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:21:33.699Z",
+ "updated": "2026-12-15T14:18:26.242Z",
  "classes": [
   {
    "date": "2026-12-16",
@@ -111,7 +111,7 @@
    "name": "Bougie très gourmade",
    "duration": "2 heures",
    "price": 60,
-   "spots": 8,
+   "spots": 6,
    "typeId": "99634180",
    "groups": [
     "adultes"
