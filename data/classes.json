@@ -1,6 +1,19 @@
 {
- "updated": "2026-12-16T22:06:15.539Z",
+ "updated": "2026-12-16T22:59:12.177Z",
  "classes": [
+  {
+   "date": "2026-12-17",
+   "time": "18:30",
+   "name": "Linogravure : carte de vœux",
+   "duration": "2 heures 30 minutes",
+   "price": 40,
+   "spots": 8,
+   "typeId": "100522111",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100522111"
+  },
   {
    "date": "2026-12-18",
    "time": "11:00",
@@ -16,6 +29,19 @@
   },
   {
    "date": "2026-12-18",
+   "time": "11:00",
+   "name": "Tasse de Noël en famille (duo parent-enfant)",
+   "duration": "1 heure 30 minutes",
+   "price": 15,
+   "spots": 8,
+   "typeId": "100509380",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509380"
+  },
+  {
+   "date": "2026-12-18",
    "time": "18:30",
    "name": "Atelier broderie perlée",
    "duration": "2 heures 30 minutes",
@@ -26,6 +52,19 @@
     "adultes"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120357"
+  },
+  {
+   "date": "2026-12-18",
+   "time": "18:30",
+   "name": "Broderie perlée : déco de Noël",
+   "duration": "2 heures 30 minutes",
+   "price": 40,
+   "spots": 6,
+   "typeId": "100509330",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509330"
   },
   {
    "date": "2026-12-19",
@@ -65,6 +104,84 @@
     "famille"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=99634268"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "name": "Bougie gourmande de Noël",
+   "duration": "2 heures",
+   "price": 50,
+   "spots": 6,
+   "typeId": "100509155",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509155"
+  },
+  {
+   "date": "2026-12-19",
+   "time": "10:00",
+   "name": "Peinture sur gâteau en famille (duo parent-enfant)",
+   "duration": "2 heures",
+   "price": 55,
+   "spots": 4,
+   "typeId": "100522099",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100522099"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "10:00",
+   "name": "Petit déj + carte de vœux en aquarelle",
+   "duration": "2 heures",
+   "price": 40,
+   "spots": 8,
+   "typeId": "100522093",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100522093"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "13:00",
+   "name": "Flash broderie",
+   "duration": "1 heure",
+   "price": 20,
+   "spots": 10,
+   "typeId": null,
+   "groups": [
+    "noel"
+   ],
+   "url": "https://bobinelyon.as.me/schedule/1270a6ce/"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "14:30",
+   "name": "Flash tufting",
+   "duration": "1 heure",
+   "price": 40,
+   "spots": 4,
+   "typeId": null,
+   "groups": [
+    "noel"
+   ],
+   "url": "https://bobinelyon.as.me/schedule/1270a6ce/"
+  },
+  {
+   "date": "2026-12-20",
+   "time": "16:00",
+   "name": "Mini attrape-soleil",
+   "duration": "1 heure",
+   "price": 20,
+   "spots": 10,
+   "typeId": null,
+   "groups": [
+    "noel"
+   ],
+   "url": "https://bobinelyon.as.me/schedule/1270a6ce/"
   },
   {
    "date": "2026-12-21",
@@ -120,6 +237,19 @@
   },
   {
    "date": "2026-12-21",
+   "time": "14:00",
+   "name": "Décoration de Noël en feutrine en famille (duo parent-enfant)",
+   "duration": "1 heure 30 minutes",
+   "price": 40,
+   "spots": 4,
+   "typeId": "100509288",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509288"
+  },
+  {
+   "date": "2026-12-21",
    "time": "16:00",
    "name": "Peinture sur céramique - à partir de 35€",
    "duration": "1 heure 30 minutes",
@@ -130,6 +260,19 @@
     "adultes"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=96812470"
+  },
+  {
+   "date": "2026-12-21",
+   "time": "16:00",
+   "name": "Peinture sur céramique en famille (duo parent-enfant)",
+   "duration": "1 heure 30 minutes",
+   "price": 15,
+   "spots": 5,
+   "typeId": "100509395",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509395"
   },
   {
    "date": "2026-12-22",
@@ -145,6 +288,19 @@
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=86231248"
   },
   {
+   "date": "2026-12-22",
+   "time": "14:00",
+   "name": "Bougie gourmande en famille (duo parent-enfant)",
+   "duration": "2 heures",
+   "price": 50,
+   "spots": 4,
+   "typeId": "100509232",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509232"
+  },
+  {
    "date": "2026-12-23",
    "time": "10:00",
    "name": "Atelier initiation Punch Needle : Créer sa décoration murale",
@@ -156,6 +312,45 @@
     "adultes"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120302"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:00",
+   "name": "Punch needle en famille : ma déco de Noël (duo parent-enfant)",
+   "duration": "1 heure 30 minutes",
+   "price": 40,
+   "spots": 6,
+   "typeId": "100509293",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509293"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "10:00",
+   "name": "Punch needle : ma déco de Noël",
+   "duration": "1 heure 30 minutes",
+   "price": 40,
+   "spots": 6,
+   "typeId": "101189851",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=101189851"
+  },
+  {
+   "date": "2026-12-23",
+   "time": "16:00",
+   "name": "Goûter + bougies gourmandes",
+   "duration": "2 heures",
+   "price": 60,
+   "spots": 7,
+   "typeId": "100509205",
+   "groups": [
+    "noel"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509205"
   },
   {
    "date": "2027-01-07",
