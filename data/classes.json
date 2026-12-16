@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-16T01:56:12.128Z",
+ "updated": "2026-12-16T02:37:51.093Z",
  "classes": [
-  {
-   "date": "2026-12-16",
-   "time": "15:00",
-   "name": "Suspension de Noël en céramique en famille (duo parent-enfant)",
-   "duration": "2 heures",
-   "price": 15,
-   "spots": 3,
-   "typeId": "100509399",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509399"
-  },
   {
    "date": "2026-12-16",
    "time": "18:30",
