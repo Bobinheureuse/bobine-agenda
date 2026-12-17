@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:01:08.087Z",
+ "updated": "2026-12-17T22:57:40.907Z",
  "classes": [
   {
    "date": "2026-12-18",
@@ -774,7 +774,7 @@
    "name": "Ma première broderie en famille (duo parent-enfant, dès 6 ans)",
    "duration": "1 heure 30 minutes",
    "price": 40,
-   "spots": 6,
+   "spots": 5,
    "typeId": "91029942",
    "groups": [
     "famille"
