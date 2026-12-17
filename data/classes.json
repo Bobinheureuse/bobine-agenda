@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-17T11:28:55.059Z",
+ "updated": "2026-12-17T12:07:16.448Z",
  "classes": [
-  {
-   "date": "2026-12-17",
-   "time": "18:30",
-   "name": "Linogravure : carte de vœux",
-   "duration": "2 heures 30 minutes",
-   "price": 40,
-   "spots": 8,
-   "typeId": "100522111",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100522111"
-  },
   {
    "date": "2026-12-18",
    "time": "11:00",
