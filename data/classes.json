@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:42:00.301Z",
+ "updated": "2026-12-18T09:38:42.790Z",
  "classes": [
   {
    "date": "2026-12-18",
@@ -26,19 +26,6 @@
     "noel"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509330"
-  },
-  {
-   "date": "2026-12-19",
-   "time": "10:00",
-   "name": "Atelier bougie gourmande",
-   "duration": "2 heures",
-   "price": 50,
-   "spots": 7,
-   "typeId": "86231248",
-   "groups": [
-    "adultes"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=86231248"
   },
   {
    "date": "2026-12-19",
@@ -299,19 +286,6 @@
     "noel"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=101189851"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "16:00",
-   "name": "Goûter + bougies gourmandes",
-   "duration": "2 heures",
-   "price": 60,
-   "spots": 7,
-   "typeId": "100509205",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509205"
   },
   {
    "date": "2027-01-07",
