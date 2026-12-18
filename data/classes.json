@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:04:45.921Z",
+ "updated": "2026-12-18T22:00:23.105Z",
  "classes": [
   {
    "date": "2026-12-19",
@@ -98,7 +98,7 @@
    "name": "Mini attrape-soleil",
    "duration": "1 heure",
    "price": 20,
-   "spots": 10,
+   "spots": 8,
    "typeId": null,
    "groups": [
     "noel"
@@ -280,7 +280,7 @@
    "name": "Broderie point de croix + kit Cotton Clara au choix",
    "duration": "2 heures",
    "price": 45,
-   "spots": 6,
+   "spots": 4,
    "typeId": "99637257",
    "groups": [
     "adultes"
