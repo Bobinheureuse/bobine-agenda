@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-18T11:29:24.244Z",
+ "updated": "2026-12-18T12:09:21.372Z",
  "classes": [
-  {
-   "date": "2026-12-18",
-   "time": "18:30",
-   "name": "Atelier broderie perlée",
-   "duration": "2 heures 30 minutes",
-   "price": 40,
-   "spots": 20,
-   "typeId": "84120357",
-   "groups": [
-    "adultes"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120357"
-  },
   {
    "date": "2026-12-19",
    "time": "10:00",
@@ -559,6 +546,19 @@
     "adultes"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120302"
+  },
+  {
+   "date": "2027-01-30",
+   "time": "17:00",
+   "name": "Portrait en feutrage : mon animal en laine sur tambour",
+   "duration": "2 heures",
+   "price": 45,
+   "spots": 6,
+   "typeId": "101285686",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=101285686"
   },
   {
    "date": "2027-02-03",
