@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:02:46.898Z",
+ "updated": "2026-12-18T17:03:20.918Z",
  "classes": [
   {
    "date": "2026-12-19",
@@ -406,6 +406,19 @@
   },
   {
    "date": "2027-01-20",
+   "time": "15:00",
+   "name": "Bougie pâtisserie en famille (duo parent-enfant)",
+   "duration": "2 heures",
+   "price": 50,
+   "spots": 4,
+   "typeId": "99634268",
+   "groups": [
+    "famille"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=99634268"
+  },
+  {
+   "date": "2027-01-20",
    "time": "18:30",
    "name": "Atelier Tufting",
    "duration": "3 heures",
@@ -483,6 +496,19 @@
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=86231248"
   },
   {
+   "date": "2027-01-27",
+   "time": "18:30",
+   "name": "Atelier attrape-soleil / sun-catcher",
+   "duration": "1 heure 30 minutes",
+   "price": 35,
+   "spots": 8,
+   "typeId": "96817135",
+   "groups": [
+    "adultes"
+   ],
+   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=96817135"
+  },
+  {
    "date": "2027-01-28",
    "time": "18:30",
    "name": "Atelier broderie perlée",
@@ -494,19 +520,6 @@
     "adultes"
    ],
    "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120357"
-  },
-  {
-   "date": "2027-01-30",
-   "time": "10:00",
-   "name": "Atelier attrape-soleil / sun-catcher",
-   "duration": "1 heure 30 minutes",
-   "price": 35,
-   "spots": 8,
-   "typeId": "96817135",
-   "groups": [
-    "adultes"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=96817135"
   },
   {
    "date": "2027-01-30",
