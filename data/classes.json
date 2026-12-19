@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:27:15.925Z",
+ "updated": "2026-12-19T15:58:53.494Z",
  "classes": [
   {
    "date": "2026-12-20",
@@ -111,7 +111,7 @@
    "name": "Décoration de Noël en feutrine en famille (duo parent-enfant)",
    "duration": "1 heure 30 minutes",
    "price": 40,
-   "spots": 4,
+   "spots": 3,
    "typeId": "100509288",
    "groups": [
     "noel"
