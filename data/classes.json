@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:57:53.815Z",
+ "updated": "2026-12-19T15:27:15.925Z",
  "classes": [
   {
    "date": "2026-12-20",
@@ -514,7 +514,7 @@
    "name": "Portrait en feutrage : mon animal en laine sur tambour",
    "duration": "2 heures",
    "price": 45,
-   "spots": 6,
+   "spots": 4,
    "typeId": "101285686",
    "groups": [
     "adultes"
