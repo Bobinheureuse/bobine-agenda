@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-20T05:05:26.542Z",
+ "updated": "2026-12-20T05:59:30.038Z",
  "classes": [
-  {
-   "date": "2026-12-20",
-   "time": "13:00",
-   "name": "Flash broderie",
-   "duration": "1 heure",
-   "price": 20,
-   "spots": 10,
-   "typeId": null,
-   "groups": [
-    "noel"
-   ],
-   "url": "https://bobinelyon.as.me/schedule/1270a6ce/"
-  },
   {
    "date": "2026-12-20",
    "time": "14:30",
