@@ -1,19 +1,6 @@
 {
- "updated": "2026-12-20T02:05:19.614Z",
+ "updated": "2026-12-20T03:06:08.128Z",
  "classes": [
-  {
-   "date": "2026-12-20",
-   "time": "10:00",
-   "name": "Petit déj + carte de vœux en aquarelle",
-   "duration": "2 heures",
-   "price": 40,
-   "spots": 8,
-   "typeId": "100522093",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100522093"
-  },
   {
    "date": "2026-12-20",
    "time": "13:00",
