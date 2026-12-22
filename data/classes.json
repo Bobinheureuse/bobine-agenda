@@ -1,32 +1,6 @@
 {
- "updated": "2026-12-22T06:47:49.971Z",
+ "updated": "2026-12-22T07:57:27.115Z",
  "classes": [
-  {
-   "date": "2026-12-22",
-   "time": "14:00",
-   "name": "Atelier bougie gourmande",
-   "duration": "2 heures",
-   "price": 50,
-   "spots": 7,
-   "typeId": "86231248",
-   "groups": [
-    "adultes"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=86231248"
-  },
-  {
-   "date": "2026-12-22",
-   "time": "14:00",
-   "name": "Bougie gourmande en famille (duo parent-enfant)",
-   "duration": "2 heures",
-   "price": 50,
-   "spots": 4,
-   "typeId": "100509232",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509232"
-  },
   {
    "date": "2026-12-23",
    "time": "10:00",
