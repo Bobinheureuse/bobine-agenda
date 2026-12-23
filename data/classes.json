@@ -1,45 +1,6 @@
 {
- "updated": "2026-12-23T02:42:09.356Z",
+ "updated": "2026-12-23T03:41:12.823Z",
  "classes": [
-  {
-   "date": "2026-12-23",
-   "time": "10:00",
-   "name": "Atelier initiation Punch Needle : Créer sa décoration murale",
-   "duration": "2 heures 30 minutes",
-   "price": 50,
-   "spots": 20,
-   "typeId": "84120302",
-   "groups": [
-    "adultes"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=84120302"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:00",
-   "name": "Punch needle en famille : ma déco de Noël (duo parent-enfant)",
-   "duration": "1 heure 30 minutes",
-   "price": 40,
-   "spots": 5,
-   "typeId": "100509293",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=100509293"
-  },
-  {
-   "date": "2026-12-23",
-   "time": "10:00",
-   "name": "Punch needle : ma déco de Noël",
-   "duration": "1 heure 30 minutes",
-   "price": 40,
-   "spots": 6,
-   "typeId": "101189851",
-   "groups": [
-    "noel"
-   ],
-   "url": "https://app.acuityscheduling.com/schedule.php?owner=37120918&appointmentType=101189851"
-  },
   {
    "date": "2027-01-07",
    "time": "18:30",
