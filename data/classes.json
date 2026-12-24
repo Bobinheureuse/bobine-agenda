@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:08:12.806Z",
+ "updated": "2026-12-24T23:59:21.225Z",
  "classes": [
   {
    "date": "2027-01-07",
@@ -267,7 +267,7 @@
    "name": "Atelier linogravure",
    "duration": "2 heures 30 minutes",
    "price": 40,
-   "spots": 8,
+   "spots": 7,
    "typeId": "86792092",
    "groups": [
     "adultes"
